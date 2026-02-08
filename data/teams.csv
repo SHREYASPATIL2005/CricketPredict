@@ -1,0 +1,79 @@
+id,name,shortName,type,countryId,leagueId,logoUrl,primaryColor,secondaryColor,homeVenueId,foundedYear,captain,coach,titlesWon,isActive
+1,India,IND,national,1,,,#138808,#FF9933,1,1932,Suryakumar Yadav,Gautam Gambhir,2,true
+2,Australia,AUS,national,2,,,#FFD700,#006400,11,1905,Mitchell Marsh,Andrew McDonald,6,true
+3,England,ENG,national,3,,,#003366,#CE1124,16,1877,Jos Buttler,Marcus Trescothick,2,true
+4,Pakistan,PAK,national,4,,,#01411C,#FFFFFF,22,1952,Mohammad Rizwan,Gary Kirsten,1,true
+5,New Zealand,NZL,national,5,,,#000000,#FFFFFF,38,1930,Mitchell Santner,Gary Stead,0,true
+6,South Africa,RSA,national,6,,,#007A3D,#FFB81C,26,1991,Aiden Markram,Rob Walter,0,true
+7,Sri Lanka,SL,national,7,,,#8B0000,#FFD700,33,1975,Charith Asalanka,Sanath Jayasuriya,1,true
+8,West Indies,WI,national,8,,,#7B0041,#FFD700,35,1928,Rovman Powell,Daren Sammy,2,true
+9,Bangladesh,BAN,national,9,,,#006A4E,#F42A41,34,2000,Najmul Hossain Shanto,Phil Simmons,0,true
+10,Afghanistan,AFG,national,10,,,#000000,#D32011,,2001,Rashid Khan,Jonathan Trott,0,true
+101,Chennai Super Kings,CSK,franchise,1,1,,#FFC107,#FFE57F,4,2008,Ruturaj Gaikwad,Stephen Fleming,6,true
+102,Mumbai Indians,MI,franchise,1,1,,#004BA0,#D4AF37,1,2008,Hardik Pandya,Mahela Jayawardene,6,true
+103,Royal Challengers Bengaluru,RCB,franchise,1,1,,#EC1C24,#000000,3,2008,Rajat Patidar,Andy Flower,0,true
+104,Kolkata Knight Riders,KKR,franchise,1,1,,#3B0066,#FFD700,2,2008,Nitish Rana,Chandrakant Pandit,3,true
+105,Delhi Capitals,DC,franchise,1,1,,#004C93,#EF1C25,7,2008,Rishabh Pant,Ricky Ponting,0,true
+106,Rajasthan Royals,RR,franchise,1,1,,#E91E63,#254AA5,9,2008,Sanju Samson,Kumar Sangakkara,1,true
+107,Punjab Kings,PBKS,franchise,1,1,,#ED1B24,#A7A9AC,8,2008,Sam Curran,Ricky Ponting,0,true
+108,Sunrisers Hyderabad,SRH,franchise,1,1,,#FF822A,#000000,6,2013,Heinrich Klaasen,Daniel Vettori,2,true
+109,Gujarat Titans,GT,franchise,1,1,,#1C1C1C,#CBA92B,5,2022,Shubman Gill,Ashish Nehra,1,true
+110,Lucknow Super Giants,LSG,franchise,1,1,,#A72056,#FFCC00,10,2022,Nicholas Pooran,Justin Langer,0,true
+201,Sydney Sixers,SIX,franchise,2,2,,#FF00FF,#000000,12,2011,Moises Henriques,Greg Shipperd,2,true
+202,Perth Scorchers,SCO,franchise,2,2,,#FF6600,#000000,15,2011,Ashton Turner,Adam Voges,5,true
+203,Melbourne Stars,STA,franchise,2,2,,#00A651,#000000,11,2011,Marcus Stoinis,David Hussey,0,true
+204,Brisbane Heat,HEA,franchise,2,2,,#00B7EB,#8B0000,13,2011,Usman Khawaja,Wade Seccombe,1,true
+205,Adelaide Strikers,STR,franchise,2,2,,#005DAA,#EF3E42,14,2011,Matt Short,Jason Gillespie,1,true
+206,Sydney Thunder,THU,franchise,2,2,,#39B54A,#000000,12,2011,David Warner,Trevor Bayliss,1,true
+207,Melbourne Renegades,REN,franchise,2,2,,#CC0000,#000000,11,2011,Nic Maddinson,David Saker,1,true
+208,Hobart Hurricanes,HUR,franchise,2,2,,#68217A,#FFFFFF,,2011,Nathan Ellis,Jeff Vaughan,0,true
+301,Karachi Kings,KK,franchise,4,3,,#006EB6,#000000,22,2015,Imad Wasim,Peter Moores,1,true
+302,Lahore Qalandars,LQ,franchise,4,3,,#00A859,#000000,21,2015,Shaheen Afridi,Aaqib Javed,2,true
+303,Multan Sultans,MS,franchise,4,3,,#1D71B8,#FFD700,24,2017,Mohammad Rizwan,Abdul Razzaq,2,true
+304,Peshawar Zalmi,PZ,franchise,4,3,,#FFCC00,#000000,23,2015,Babar Azam,Jason Gillespie,1,true
+305,Islamabad United,IU,franchise,4,3,,#E31E24,#000000,23,2015,Shadab Khan,Colin Munro,2,true
+306,Quetta Gladiators,QG,franchise,4,3,,#4B0082,#FFD700,22,2015,Sarfaraz Ahmed,Shane Watson,1,true
+401,Trinbago Knight Riders,TKR,franchise,8,4,,#3B0066,#FFD700,35,2013,Kieron Pollard,Brendon McCullum,4,true
+402,Guyana Amazon Warriors,GAW,franchise,8,4,,#00A859,#000000,,2013,Shimron Hetmyer,Lance Klusener,0,true
+403,Jamaica Tallawahs,JT,franchise,8,4,,#00FF00,#000000,37,2013,Rovman Powell,Ramnaresh Sarwan,2,true
+404,Barbados Royals,BR,franchise,8,4,,#FFD700,#6B5B95,36,2013,David Miller,Trevor Penney,0,true
+405,St Kitts & Nevis Patriots,SNP,franchise,8,4,,#FF0000,#008000,,2015,Evin Lewis,Simon Helmot,0,true
+406,St Lucia Kings,SLK,franchise,8,4,,#00BFFF,#000000,,2020,Faf du Plessis,Daren Sammy,0,true
+501,Oval Invincibles,OI,franchise,3,5,,#00C853,#000000,17,2021,Sam Billings,Tom Moody,2,true
+502,Manchester Originals,MO,franchise,3,5,,#FF5722,#000000,18,2021,Jos Buttler,Simon Katich,0,true
+503,Southern Brave,SB,franchise,3,5,,#304FFE,#FFFFFF,,2021,James Vince,Mahela Jayawardene,1,true
+504,Trent Rockets,TR,franchise,3,5,,#00BCD4,#000000,,2021,Alex Hales,Andy Flower,0,true
+505,Birmingham Phoenix,BP,franchise,3,5,,#FFEB3B,#000000,19,2021,Moeen Ali,Daniel Vettori,0,true
+506,Northern Superchargers,NS,franchise,3,5,,#9C27B0,#FFFFFF,20,2021,Harry Brook,Andrew Flintoff,0,true
+507,Welsh Fire,WF,franchise,3,5,,#F44336,#000000,,2021,Jonny Bairstow,Gary Kirsten,0,true
+508,London Spirit,LS,franchise,3,5,,#2196F3,#FFFFFF,16,2021,Eoin Morgan,Shane Warne,0,true
+601,Sunrisers Eastern Cape,SEC,franchise,6,6,,#FF6B00,#000000,29,2023,Aiden Markram,Adrian Birrell,1,true
+602,MI Cape Town,MICT,franchise,6,6,,#004BA0,#D4AF37,25,2023,Rashid Khan,Simon Katich,0,true
+603,Pretoria Capitals,PC,franchise,6,6,,#00AEEF,#000000,27,2023,Wayne Parnell,Graham Ford,0,true
+604,Paarl Royals,PR,franchise,6,6,,#E91E63,#254AA5,,2023,David Miller,JP Duminy,0,true
+605,Durban Super Giants,DSG,franchise,6,6,,#FFD700,#000000,28,2023,Quinton de Kock,Lance Klusener,0,true
+606,Joburg Super Kings,JSK,franchise,6,6,,#FFC107,#FFE57F,26,2023,Faf du Plessis,Stephen Fleming,0,true
+701,Gulf Giants,GG,franchise,15,7,,#000080,#FFD700,30,2023,Shimron Hetmyer,Andy Flower,0,true
+702,Dubai Capitals,DUB,franchise,15,7,,#004C93,#EF1C25,30,2023,Rovman Powell,Shane Watson,0,true
+703,MI Emirates,MIE,franchise,15,7,,#004BA0,#D4AF37,31,2023,Nicholas Pooran,Robin Singh,1,true
+704,Abu Dhabi Knight Riders,ADKR,franchise,15,7,,#3B0066,#FFD700,31,2023,Sunil Narine,James Franklin,0,true
+705,Sharjah Warriors,SW,franchise,15,7,,#FF6600,#000000,32,2023,Mohammad Nabi,Tom Moody,0,true
+706,Desert Vipers,DV,franchise,15,7,,#00A859,#000000,30,2023,Alex Hales,Colin Ingram,0,true
+801,Comilla Victorians,CV,franchise,9,8,,#FFD700,#000000,34,2012,Imrul Kayes,Mashrafe Mortaza,3,true
+802,Dhaka Dominators,DD,franchise,9,8,,#E31E24,#000000,34,2022,Shakib Al Hasan,Khaled Mahmud,0,true
+803,Fortune Barishal,FB,franchise,9,8,,#00A859,#000000,,2019,Tamim Iqbal,Sridharan Sriram,0,true
+804,Rangpur Riders,RRD,franchise,9,8,,#FF6B00,#000000,,2013,Nurul Hasan,Nazmul Abedin,1,true
+805,Sylhet Strikers,SS,franchise,9,8,,#0066CC,#FFFFFF,,2013,Nicholas Pooran,Stuart Law,1,true
+806,Chattogram Challengers,CC,franchise,9,8,,#1D71B8,#000000,,2013,Afif Hossain,Mohammad Salahuddin,1,true
+807,Khulna Tigers,KT,franchise,9,8,,#FF5722,#000000,,2019,Mahmudullah,Tom Moody,0,true
+901,Colombo Strikers,CS,franchise,7,9,,#E31E24,#000000,33,2022,Charith Asalanka,Chaminda Vaas,0,true
+902,Jaffna Kings,JK,franchise,7,9,,#FFD700,#000000,,2020,Thisara Perera,Tom Moody,2,true
+903,Kandy Falcons,KF,franchise,7,9,,#9C27B0,#FFD700,,2022,Wanindu Hasaranga,Chris Gayle,1,true
+904,Dambulla Aura,DA,franchise,7,9,,#00BCD4,#000000,,2022,Kusal Mendis,Samaraweera,0,true
+905,Galle Marvels,GM,franchise,7,9,,#004BA0,#FFD700,,2023,Bhanuka Rajapaksa,Rangana Herath,0,true
+1001,Los Angeles Knight Riders,LAKR,franchise,17,10,,#3B0066,#FFD700,,2023,Sunil Narine,Ashley Giles,0,true
+1002,MI New York,MINY,franchise,17,10,,#004BA0,#D4AF37,,2023,Nicholas Pooran,Kieron Pollard,1,true
+1003,San Francisco Unicorns,SFU,franchise,17,10,,#FF69B4,#FFFFFF,,2023,Aaron Jones,Sanjay Bangar,0,true
+1004,Seattle Orcas,SEO,franchise,17,10,,#006B54,#FFFFFF,,2023,Quinton de Kock,JP Duminy,0,true
+1005,Texas Super Kings,TSK,franchise,17,10,,#FFC107,#FFE57F,,2023,Du Plessis,Stephen Fleming,0,true
+1006,Washington Freedom,WFR,franchise,17,10,,#B22234,#FFFFFF,,2023,Steven Taylor,Brian Lara,0,true

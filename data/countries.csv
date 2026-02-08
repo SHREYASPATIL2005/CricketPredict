@@ -1,0 +1,33 @@
+id,name,code,flagEmoji,iccMember,iccRankingT20,iccRankingODI,iccRankingTest,isActive
+1,India,IND,🇮🇳,true,1,1,2,true
+2,Australia,AUS,🇦🇺,true,4,3,1,true
+3,England,ENG,🏴󠁧󠁢󠁥󠁮󠁧󠁿,true,2,2,3,true
+4,Pakistan,PAK,🇵🇰,true,6,5,6,true
+5,New Zealand,NZL,🇳🇿,true,7,6,5,true
+6,South Africa,RSA,🇿🇦,true,3,4,4,true
+7,Sri Lanka,SL,🇱🇰,true,8,8,8,true
+8,West Indies,WI,🏝️,true,5,9,9,true
+9,Bangladesh,BAN,🇧🇩,true,10,7,7,true
+10,Afghanistan,AFG,🇦🇫,true,9,10,10,true
+11,Ireland,IRE,🇮🇪,true,11,11,11,true
+12,Zimbabwe,ZIM,🇿🇼,true,12,12,12,true
+13,Netherlands,NED,🇳🇱,false,,,,true
+14,Scotland,SCO,🏴󠁧󠁢󠁳󠁣󠁴󠁿,false,,,,true
+15,United Arab Emirates,UAE,🇦🇪,false,,,,true
+16,Nepal,NEP,🇳🇵,false,,,,true
+17,United States,USA,🇺🇸,false,,,,true
+18,Oman,OMA,🇴🇲,false,,,,true
+19,Namibia,NAM,🇳🇦,false,,,,true
+20,Canada,CAN,🇨🇦,false,,,,true
+21,Hong Kong,HK,🇭🇰,false,,,,true
+22,Papua New Guinea,PNG,🇵🇬,false,,,,true
+23,Singapore,SGP,🇸🇬,false,,,,true
+24,Kenya,KEN,🇰🇪,false,,,,true
+25,Uganda,UGA,🇺🇬,false,,,,true
+26,Jersey,JEY,🇯🇪,false,,,,true
+27,Germany,GER,🇩🇪,false,,,,true
+28,Italy,ITA,🇮🇹,false,,,,true
+29,Kuwait,KUW,🇰🇼,false,,,,true
+30,Malaysia,MAS,🇲🇾,false,,,,true
+31,Bermuda,BER,🇧🇲,false,,,,true
+32,Tanzania,TAN,🇹🇿,false,,,,true

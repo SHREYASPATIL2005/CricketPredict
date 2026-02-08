@@ -1,0 +1,14 @@
+id,name,shortName,countryId,format,season,startDate,endDate,logoUrl,primaryColor,isActive
+1,Indian Premier League,IPL,1,T20,2024,2024-03-22,2024-05-26,,#1D4ED8,true
+2,Big Bash League,BBL,2,T20,2024-25,2024-12-15,2025-02-08,,#00B140,true
+3,Pakistan Super League,PSL,4,T20,2024,2024-02-17,2024-03-18,,#006400,true
+4,Caribbean Premier League,CPL,8,T20,2024,2024-08-28,2024-10-06,,#FFD700,true
+5,The Hundred,HND,3,T20,2024,2024-07-23,2024-08-18,,#000000,true
+6,SA20 League,SA20,6,T20,2024,2024-01-10,2024-02-11,,#007A33,true
+7,International League T20,ILT20,15,T20,2024,2024-01-13,2024-02-12,,#C8A951,true
+8,Bangladesh Premier League,BPL,9,T20,2024,2024-01-06,2024-02-16,,#006A4E,true
+9,Lanka Premier League,LPL,7,T20,2024,2024-07-01,2024-07-21,,#8B0000,true
+10,Major League Cricket,MLC,17,T20,2024,2024-07-04,2024-07-28,,#B22234,true
+11,ICC T20 World Cup,T20WC,1,T20,2024,2024-06-01,2024-06-29,,#1E40AF,true
+12,ICC ODI World Cup,ODIWC,1,ODI,2023,2023-10-05,2023-11-19,,#1E40AF,true
+13,ICC World Test Championship,WTC,1,Test,2023-25,2023-06-01,2025-06-30,,#1E40AF,true

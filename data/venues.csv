@@ -1,0 +1,41 @@
+id,name,city,countryId,capacity,averageScoreT20,averageScoreOdi,pitchType,isActive
+1,Wankhede Stadium,Mumbai,1,33000,175,285,Batting,true
+2,Eden Gardens,Kolkata,1,66000,168,275,Balanced,true
+3,M. Chinnaswamy Stadium,Bangalore,1,40000,185,310,Batting,true
+4,M.A. Chidambaram Stadium,Chennai,1,50000,158,260,Bowling,true
+5,Narendra Modi Stadium,Ahmedabad,1,132000,165,270,Balanced,true
+6,Rajiv Gandhi Stadium,Hyderabad,1,55000,170,280,Balanced,true
+7,Arun Jaitley Stadium,Delhi,1,48000,178,290,Batting,true
+8,Punjab Cricket Stadium,Mohali,1,26000,172,285,Batting,true
+9,Sawai Mansingh Stadium,Jaipur,1,30000,168,275,Balanced,true
+10,BRSABV Ekana Stadium,Lucknow,1,50000,162,268,Bowling,true
+11,Melbourne Cricket Ground,Melbourne,2,100024,170,285,Balanced,true
+12,Sydney Cricket Ground,Sydney,2,48000,168,280,Balanced,true
+13,The Gabba,Brisbane,2,42000,172,275,Bowling,true
+14,Adelaide Oval,Adelaide,2,53500,178,295,Batting,true
+15,Perth Stadium,Perth,2,60000,158,265,Bowling,true
+16,Lord's Cricket Ground,London,3,30000,155,260,Balanced,true
+17,The Oval,London,3,25500,162,272,Batting,true
+18,Old Trafford,Manchester,3,26000,168,278,Balanced,true
+19,Edgbaston,Birmingham,3,25000,172,285,Batting,true
+20,Headingley,Leeds,3,18350,165,268,Bowling,true
+21,Gaddafi Stadium,Lahore,4,27000,168,275,Batting,true
+22,National Stadium,Karachi,4,34000,162,270,Balanced,true
+23,Rawalpindi Cricket Stadium,Rawalpindi,4,15000,165,272,Batting,true
+24,Multan Cricket Stadium,Multan,4,35000,172,282,Batting,true
+25,Newlands,Cape Town,6,25000,175,288,Batting,true
+26,The Wanderers,Johannesburg,6,34000,182,298,Batting,true
+27,SuperSport Park,Centurion,6,22000,178,292,Batting,true
+28,Kingsmead,Durban,6,25000,168,278,Balanced,true
+29,St George's Park,Gqeberha,6,19000,165,270,Bowling,true
+30,Dubai International Stadium,Dubai,15,25000,155,262,Bowling,true
+31,Sheikh Zayed Stadium,Abu Dhabi,15,20000,152,258,Bowling,true
+32,Sharjah Cricket Stadium,Sharjah,15,27000,165,275,Balanced,true
+33,R. Premadasa Stadium,Colombo,7,35000,165,272,Balanced,true
+34,Shere Bangla Stadium,Dhaka,9,25000,158,265,Bowling,true
+35,Queen's Park Oval,Port of Spain,8,25000,168,275,Balanced,true
+36,Kensington Oval,Bridgetown,8,28000,172,280,Batting,true
+37,Sabina Park,Kingston,8,20000,165,268,Bowling,true
+38,Basin Reserve,Wellington,5,11600,162,268,Bowling,true
+39,Hagley Oval,Christchurch,5,18000,168,275,Balanced,true
+40,Eden Park,Auckland,5,50000,175,285,Batting,true

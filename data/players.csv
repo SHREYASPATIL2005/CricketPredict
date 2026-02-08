@@ -1,0 +1,156 @@
+id,name,fullName,countryId,teamIds,role,battingStyle,bowlingStyle,dateOfBirth,imageUrl,jerseyNumber,t20Matches,t20Runs,t20Wickets,t20Average,t20StrikeRate,odiMatches,odiRuns,odiWickets,testMatches,testRuns,testWickets,iccRanking,isActive
+1001,Virat Kohli,Virat Kohli,1,"1,103",Batsman,Right-hand,Right-arm Medium,1988-11-05,,18,125,12000,4,38.5,142.5,295,13906,4,116,9040,0,2,true
+1002,Rohit Sharma,Rohit Gurunath Sharma,1,"1,102",Batsman,Right-hand,Right-arm Off-break,1987-04-30,,45,148,11500,15,32.8,140.2,265,10866,8,73,4231,0,8,true
+1003,Jasprit Bumrah,Jasprit Jasbirsingh Bumrah,1,"1,102",Bowler,Right-hand,Right-arm Fast,1993-12-06,,93,68,56,180,8.2,28.5,80,25,121,40,125,181,1,true
+1004,Ravindra Jadeja,Ravindrasinh Anirudhsinh Jadeja,1,"1,101",All-Rounder,Left-hand,Left-arm Orthodox,1988-12-06,,8,72,3200,190,18.5,128.5,198,2756,220,72,3234,301,5,true
+1005,KL Rahul,Kannur Lokesh Rahul,1,"1,110",Wicket-Keeper,Right-hand,,1992-04-18,,1,72,8500,0,37.2,139.8,65,2265,0,54,2981,0,15,true
+1006,Hardik Pandya,Hardik Himanshu Pandya,1,"1,102",All-Rounder,Right-hand,Right-arm Medium-fast,1993-10-11,,33,88,3500,85,22.5,145.2,85,1560,72,22,532,18,12,true
+1007,Rishabh Pant,Rishabh Rajendra Pant,1,"1,105",Wicket-Keeper,Left-hand,,1997-10-04,,17,72,3800,0,28.5,148.5,32,928,0,46,2954,0,18,true
+1008,Shubman Gill,Shubman Gill,1,"1,109",Batsman,Right-hand,Right-arm Off-break,1999-09-08,,77,58,3200,0,35.8,138.5,62,2580,0,29,1987,0,3,true
+1009,Mohammed Shami,Mohammed Shami,1,"1,109",Bowler,Right-hand,Right-arm Fast-medium,1990-09-03,,11,24,32,95,6.8,22.5,108,55,195,67,98,229,4,true
+1010,Ravichandran Ashwin,Ravichandran Ashwin,1,"1,106",All-Rounder,Right-hand,Right-arm Off-break,1986-09-17,,99,58,950,72,15.2,118.2,116,707,156,106,3503,537,6,true
+1011,Suryakumar Yadav,Suryakumar Yadav,1,"1,102",Batsman,Right-hand,Right-arm Medium,1990-09-14,,63,68,2800,0,42.5,168.5,28,512,0,3,58,0,1,true
+1012,Yuzvendra Chahal,Yuzvendra Chahal,1,"1,106",Bowler,Right-hand,Leg-break,1990-07-23,,3,82,68,220,7.2,26.5,74,11,121,0,0,0,7,true
+1013,MS Dhoni,Mahendra Singh Dhoni,1,"101",Wicket-Keeper,Right-hand,Right-arm Medium,1981-07-07,,7,115,5200,0,28.5,135.8,350,10773,1,90,4876,0,0,true
+1014,Shreyas Iyer,Shreyas Santosh Iyer,1,"1,104",Batsman,Right-hand,Right-arm Leg-break,1994-12-06,,41,62,3600,2,32.8,135.5,48,1685,0,14,824,0,22,true
+1015,Ishan Kishan,Ishan Kishan,1,"1,102",Wicket-Keeper,Left-hand,,1998-07-18,,32,48,2500,0,28.2,138.5,28,1028,0,2,52,0,25,true
+1016,Rinku Singh,Rinku Singh,1,"1,104",Batsman,Left-hand,,1997-10-12,,29,28,1200,0,35.5,152.8,12,285,0,0,0,0,48,true
+1017,Yashasvi Jaiswal,Yashasvi Jaiswal,1,"1,106",Batsman,Left-hand,Left-arm Orthodox,2002-01-28,,55,32,1800,2,38.5,145.2,4,98,0,18,1807,0,9,true
+1018,Mohammed Siraj,Mohammed Siraj,1,"1,103",Bowler,Right-hand,Right-arm Fast,1994-03-13,,73,32,18,68,8.5,25.2,68,18,102,36,45,115,11,true
+1019,Kuldeep Yadav,Kuldeep Yadav,1,"1,105",Bowler,Left-hand,Left-arm Chinaman,1994-12-14,,99,38,45,85,7.8,24.8,85,155,138,12,96,55,14,true
+1020,Arshdeep Singh,Arshdeep Singh,1,"1,107",Bowler,Left-hand,Left-arm Fast-medium,1999-02-05,,91,52,12,95,7.5,27.5,15,2,18,0,0,0,16,true
+2001,Pat Cummins,Pat Cummins,2,"2,108",Bowler,Right-hand,Right-arm Fast,1993-05-08,,30,58,220,85,7.8,24.2,95,548,118,61,2462,275,3,true
+2002,Steve Smith,Steven Peter Devereux Smith,2,"2,105",Batsman,Right-hand,Right-arm Leg-break,1989-06-02,,49,42,3200,8,28.5,125.8,142,4812,28,111,9685,7,5,true
+2003,David Warner,David Andrew Warner,2,"2,105",Batsman,Left-hand,Right-arm Leg-break,1986-10-27,,31,112,10500,2,32.8,142.5,162,6932,0,112,8786,0,10,true
+2004,Mitchell Starc,Mitchell Aaron Starc,2,"2,205",Bowler,Left-hand,Left-arm Fast,1990-01-30,,99,48,180,92,8.2,22.5,112,625,215,85,2588,358,2,true
+2005,Glenn Maxwell,Glenn James Maxwell,2,"2,103",All-Rounder,Right-hand,Right-arm Off-break,1988-10-14,,32,112,4500,42,22.5,158.5,135,3485,52,10,339,3,6,true
+2006,Travis Head,Travis Michael Head,2,"2,108",Batsman,Left-hand,Right-arm Off-break,1993-12-29,,72,58,2100,1,28.5,155.2,58,1825,0,45,3028,0,13,true
+2007,Mitchell Marsh,Mitchell Ross Marsh,2,"2,105",All-Rounder,Right-hand,Right-arm Medium-fast,1991-10-20,,33,68,2800,35,25.5,135.8,78,1672,38,42,1945,32,17,true
+2008,Josh Hazlewood,Josh Reginald Hazlewood,2,"2,103",Bowler,Right-hand,Right-arm Fast-medium,1991-01-08,,2,26,12,65,6.8,18.5,78,18,120,68,84,268,8,true
+2009,Adam Zampa,Adam James Zampa,2,"2",Bowler,Right-hand,Leg-break,1992-03-31,,75,72,85,125,7.5,26.2,85,65,142,0,0,0,19,true
+2010,Marcus Stoinis,Marcus Peter Stoinis,2,"2,110",All-Rounder,Right-hand,Right-arm Medium,1989-08-16,,42,65,2400,45,22.8,138.5,68,1385,30,0,0,0,24,true
+2011,Cameron Green,Cameron David Green,2,"2,102",All-Rounder,Right-hand,Right-arm Fast-medium,1999-06-03,,32,32,650,18,25.2,142.5,28,515,18,28,1728,35,35,true
+2012,Alex Carey,Alex Thomas Carey,2,"2",Wicket-Keeper,Left-hand,,1991-08-27,,5,42,1500,0,22.5,128.5,98,2458,0,45,1820,0,38,true
+2013,Nathan Ellis,Nathan Geoffrey Ellis,2,"2,107",Bowler,Right-hand,Right-arm Fast-medium,1994-09-16,,11,38,8,55,7.8,28.5,8,2,8,0,0,0,42,true
+2014,Tim David,Tim David,2,"2,102",Batsman,Right-hand,,1996-03-16,,28,52,2200,0,28.5,168.5,0,0,0,0,0,0,28,true
+2015,Jake Fraser-McGurk,Jake Fraser-McGurk,2,"2,105",Batsman,Right-hand,Right-arm Medium,2002-04-12,,32,18,450,0,32.5,185.2,8,285,0,0,0,0,52,true
+3001,Joe Root,Joseph Edward Root,3,"3",Batsman,Right-hand,Right-arm Off-break,1990-12-30,,66,28,1800,12,25.8,122.5,172,6322,28,148,12402,57,4,true
+3002,Ben Stokes,Benjamin Andrew Stokes,3,"3,101",All-Rounder,Left-hand,Right-arm Fast-medium,1991-06-04,,55,48,2400,48,22.5,135.8,105,2919,74,101,6271,197,7,true
+3003,Jos Buttler,Joseph Charles Buttler,3,"3,106",Wicket-Keeper,Right-hand,,1990-09-08,,56,118,3800,0,32.5,148.5,165,4850,0,57,2968,0,11,true
+3004,Jofra Archer,Jofra Chioke Archer,3,"3,102",Bowler,Right-hand,Right-arm Fast,1995-04-01,,22,28,85,78,7.2,22.5,21,15,33,13,112,42,20,true
+3005,Jonny Bairstow,Jonathan Marc Bairstow,3,"3,107",Wicket-Keeper,Right-hand,,1989-09-26,,51,58,2200,0,28.5,142.5,99,3598,0,99,5835,0,26,true
+3006,Mark Wood,Mark Andrew Wood,3,"3,110",Bowler,Right-hand,Right-arm Fast,1990-01-11,,33,28,42,65,8.5,22.8,78,125,98,38,558,115,15,true
+3007,Moeen Ali,Moeen Munir Ali,3,"3,101",All-Rounder,Left-hand,Right-arm Off-break,1987-06-18,,18,72,2800,68,18.5,128.5,128,2258,88,68,3094,212,32,true
+3008,Sam Curran,Samuel Matthew Curran,3,"3,107",All-Rounder,Left-hand,Left-arm Medium-fast,1998-06-03,,58,52,1100,85,15.8,132.5,58,515,62,32,745,58,21,true
+3009,Liam Livingstone,Liam Stephen Livingstone,3,"3,107",All-Rounder,Right-hand,Right-arm Leg-break,1993-08-04,,23,58,2100,35,28.5,155.2,42,895,22,0,0,0,29,true
+3010,Harry Brook,Harry Cherrington Brook,3,"3,105",Batsman,Right-hand,,2001-02-22,,40,38,1800,0,38.5,152.8,28,945,0,22,1785,0,12,true
+3011,Phil Salt,Philip Dean Salt,3,"3,104",Wicket-Keeper,Right-hand,,1996-08-28,,55,52,2500,0,32.5,162.5,28,925,0,0,0,0,23,true
+3012,Adil Rashid,Adil Usman Rashid,3,"3",Bowler,Right-hand,Leg-break,1988-02-17,,1,85,320,135,6.8,24.2,128,185,182,19,285,60,18,true
+3013,Reece Topley,Reece James William Topley,3,"3",Bowler,Left-hand,Left-arm Fast-medium,1994-02-21,,67,28,15,62,7.5,22.5,28,2,35,0,0,0,45,true
+3014,Will Jacks,William George Jacks,3,"3,103",All-Rounder,Right-hand,Right-arm Off-break,1998-11-21,,5,32,1100,22,28.5,158.5,18,455,15,5,285,8,38,true
+3015,Tom Hartley,Tom William Hartley,3,"3",Bowler,Left-hand,Left-arm Orthodox,1999-05-03,,7,12,25,32,6.8,18.5,2,0,2,8,125,25,58,true
+4001,Babar Azam,Babar Azam,4,"4,304",Batsman,Right-hand,Right-arm Off-break,1994-10-15,,56,112,4200,0,42.5,135.8,115,5329,0,56,3898,0,1,true
+4002,Shaheen Afridi,Shaheen Shah Afridi,4,"4,302",Bowler,Left-hand,Left-arm Fast,1999-04-06,,10,62,85,145,6.5,22.5,48,18,92,32,35,115,6,true
+4003,Mohammad Rizwan,Mohammad Rizwan,4,"4,303",Wicket-Keeper,Right-hand,,1992-06-01,,2,95,3800,0,38.5,128.5,85,2485,0,42,1825,0,9,true
+4004,Shadab Khan,Shadab Khan,4,"4,305",All-Rounder,Right-hand,Leg-break,1998-10-04,,14,85,1200,110,18.5,132.5,68,485,82,8,125,28,22,true
+4005,Fakhar Zaman,Fakhar Zaman,4,"4,302",Batsman,Left-hand,,1990-04-10,,12,72,3200,0,28.5,142.5,78,2885,0,8,165,0,27,true
+4006,Haris Rauf,Haris Rauf,4,"4,302",Bowler,Right-hand,Right-arm Fast,1993-11-07,,18,58,28,115,7.5,25.8,25,8,38,2,2,8,19,true
+4007,Mohammad Nawaz,Mohammad Nawaz,4,"4,306",All-Rounder,Left-hand,Left-arm Orthodox,1994-03-21,,35,48,850,82,15.2,118.5,52,325,55,8,85,12,35,true
+4008,Naseem Shah,Naseem Shah,4,"4,306",Bowler,Right-hand,Right-arm Fast,2003-02-15,,95,28,12,68,8.2,28.5,22,15,28,18,85,55,28,true
+4009,Iftikhar Ahmed,Iftikhar Ahmed,4,"4,305",All-Rounder,Right-hand,Right-arm Off-break,1990-09-03,,48,52,1500,25,22.5,135.8,45,685,15,0,0,0,42,true
+4010,Imad Wasim,Imad Wasim,4,"4,301",All-Rounder,Left-hand,Left-arm Orthodox,1988-12-18,,8,62,1800,75,18.5,122.5,75,1185,45,0,0,0,48,true
+4011,Usama Mir,Usama Mir,4,"4,303",Bowler,Right-hand,Leg-break,1995-12-24,,72,28,45,55,7.2,25.8,12,8,18,0,0,0,55,true
+4012,Saim Ayub,Saim Ayub,4,"4,304",Batsman,Left-hand,Left-arm Orthodox,2002-02-04,,7,22,650,8,32.5,155.2,8,285,2,8,385,2,52,true
+4013,Mohammad Amir,Mohammad Amir,4,"4,301",Bowler,Left-hand,Left-arm Fast,1992-04-13,,18,55,120,95,6.5,18.5,68,25,118,36,215,119,62,true
+4014,Azam Khan,Azam Khan,4,"4,305",Wicket-Keeper,Right-hand,,1998-08-15,,33,28,680,0,22.5,152.8,0,0,0,0,0,0,68,true
+4015,Faheem Ashraf,Faheem Ashraf,4,"4,305",All-Rounder,Right-hand,Right-arm Fast-medium,1994-01-16,,45,38,520,45,18.5,125.8,35,285,32,12,185,18,55,true
+5001,Quinton de Kock,Quinton de Kock,6,"6,110",Wicket-Keeper,Left-hand,,1992-12-17,,1,98,3800,0,32.5,142.5,162,6358,0,60,3487,0,14,true
+5002,Kagiso Rabada,Kagiso Rabada,6,"6,109,603",Bowler,Right-hand,Right-arm Fast,1995-05-25,,25,68,65,145,6.8,22.5,98,125,172,62,2105,295,5,true
+5003,Aiden Markram,Aiden Kyle Markram,6,"6,108,601",All-Rounder,Right-hand,Right-arm Off-break,1994-10-04,,7,62,2200,15,28.5,138.5,42,1285,8,38,2385,2,16,true
+5004,David Miller,David Andrew Miller,6,"6,109",Batsman,Left-hand,Right-arm Off-break,1989-06-10,,12,118,3500,2,32.5,148.5,142,3475,0,0,0,0,24,true
+5005,Faf du Plessis,Francois du Plessis,6,"6,103",Batsman,Right-hand,Right-arm Leg-break,1984-07-13,,18,98,3200,0,28.5,135.8,148,4285,0,69,4163,0,32,true
+5006,Anrich Nortje,Anrich Nortje,6,"6,105",Bowler,Right-hand,Right-arm Fast,1993-11-16,,28,42,18,72,7.5,25.2,28,12,42,18,185,62,25,true
+5007,Heinrich Klaasen,Heinrich Klaasen,6,"6,108",Wicket-Keeper,Right-hand,,1991-07-30,,32,48,2100,0,35.8,158.5,28,785,0,12,425,0,8,true
+5008,Lungi Ngidi,Lungi Ngidi,6,"6,101",Bowler,Right-hand,Right-arm Fast,1996-03-29,,10,42,8,68,7.2,22.5,52,18,85,15,85,45,30,true
+5009,Marco Jansen,Marco Jansen,6,"6,108",All-Rounder,Left-hand,Left-arm Fast-medium,2000-05-01,,32,32,420,58,12.5,115.8,22,125,35,22,585,78,33,true
+5010,Tristan Stubbs,Tristan Stubbs,6,"6,108",Batsman,Right-hand,,1999-11-27,,22,32,1100,0,35.5,165.2,18,385,0,2,52,0,40,true
+5011,Reeza Hendricks,Reeza Hendricks,6,"6",Batsman,Right-hand,,1989-08-14,,29,58,2400,0,28.5,128.5,42,1385,0,0,0,0,45,true
+5012,Tabraiz Shamsi,Tabraiz Shamsi,6,"6",Bowler,Left-hand,Left-arm Chinaman,1990-02-18,,18,62,25,95,6.8,22.5,62,15,82,0,0,0,35,true
+5013,Keshav Maharaj,Keshav Maharaj,6,"6",All-Rounder,Left-hand,Left-arm Orthodox,1990-02-07,,16,38,180,42,12.5,108.5,28,85,38,58,1385,195,38,true
+5014,Gerald Coetzee,Gerald Coetzee,6,"6,102",Bowler,Right-hand,Right-arm Fast,2000-10-05,,18,18,8,38,8.5,28.5,12,2,18,8,85,25,48,true
+5015,Ryan Rickelton,Ryan Rickelton,6,"6",Batsman,Left-hand,,1996-09-11,,28,22,850,0,32.5,135.8,8,285,0,8,525,0,55,true
+6001,Kane Williamson,Kane Stuart Williamson,5,"5,109",Batsman,Right-hand,Right-arm Off-break,1990-08-08,,22,78,2400,5,28.5,122.5,168,6551,29,100,8743,35,7,true
+6002,Trent Boult,Trent Alexander Boult,5,"5,106",Bowler,Right-hand,Left-arm Fast,1989-07-22,,2,68,45,115,7.2,22.5,98,25,175,85,125,325,13,true
+6003,Tim Southee,Timothy Grant Southee,5,"5,104",Bowler,Right-hand,Right-arm Medium-fast,1988-12-11,,11,95,185,135,7.5,28.5,152,325,210,102,885,385,22,true
+6004,Devon Conway,Devon Philip Conway,5,"5,101",Batsman,Left-hand,,1991-07-08,,14,48,2100,0,38.5,138.5,25,985,0,22,1785,0,18,true
+6005,Daryl Mitchell,Daryl Mitchell,5,"5",All-Rounder,Right-hand,Right-arm Medium,1991-05-20,,8,45,1800,8,28.5,132.5,52,1685,2,15,985,8,28,true
+6006,Glenn Phillips,Glenn Phillips,5,"5",Batsman,Right-hand,Right-arm Off-break,1996-12-06,,31,62,2200,15,32.5,155.8,35,785,8,18,985,12,21,true
+6007,Mitchell Santner,Mitchell Josef Santner,5,"5,101",All-Rounder,Left-hand,Left-arm Orthodox,1992-02-05,,88,72,980,68,15.5,118.5,78,685,82,42,885,112,35,true
+6008,Lockie Ferguson,Lockie Ferguson,5,"5,104",Bowler,Right-hand,Right-arm Fast,1991-06-13,,19,52,32,85,7.5,25.8,25,8,38,0,0,0,28,true
+6009,Rachin Ravindra,Rachin Ravindra,5,"5,101",All-Rounder,Left-hand,Left-arm Orthodox,1999-11-18,,22,28,950,12,32.5,142.5,22,785,8,12,985,8,19,true
+6010,Matt Henry,Matthew James Henry,5,"5",Bowler,Right-hand,Right-arm Fast-medium,1991-12-14,,75,32,18,62,6.8,18.5,68,85,112,18,185,62,38,true
+6011,Mark Chapman,Mark Chapman,5,"5",Batsman,Left-hand,Left-arm Orthodox,1994-06-27,,5,42,1200,8,28.5,135.8,15,385,2,0,0,0,55,true
+6012,Michael Bracewell,Michael Bracewell,5,"5",All-Rounder,Right-hand,Right-arm Off-break,1991-04-17,,81,38,650,35,18.5,145.8,28,425,18,8,285,15,48,true
+6013,Ish Sodhi,Inderbir Singh Sodhi,5,"5,106",Bowler,Right-hand,Leg-break,1992-10-31,,6,68,85,95,6.5,22.5,48,85,62,12,85,22,42,true
+6014,Finn Allen,Finn Allen,5,"5,103",Batsman,Right-hand,,1999-04-22,,35,38,1100,0,28.5,168.5,8,185,0,0,0,0,32,true
+6015,Adam Milne,Adam Milne,5,"5",Bowler,Right-hand,Right-arm Fast,1992-04-12,,21,42,12,48,7.8,28.5,38,18,52,0,0,0,58,true
+7001,Nicholas Pooran,Nicholas Pooran,8,"8,110",Wicket-Keeper,Left-hand,,1995-10-02,,2,115,3500,0,28.5,152.8,68,1585,0,2,18,0,11,true
+7002,Andre Russell,Andre Dwayne Russell,8,"8,104,401",All-Rounder,Right-hand,Right-arm Fast,1988-04-29,,12,425,7200,185,22.5,178.5,68,985,52,0,0,0,17,true
+7003,Shimron Hetmyer,Shimron Odilon Hetmyer,8,"8,106,402",Batsman,Left-hand,,1996-12-26,,6,72,1800,0,28.5,148.5,48,1285,0,16,825,0,28,true
+7004,Sunil Narine,Sunil Philip Narine,8,"8,104,401",All-Rounder,Left-hand,Right-arm Off-break,1988-05-26,,75,118,4800,195,15.5,165.8,65,285,92,0,0,0,8,true
+7005,Jason Holder,Jason Omar Holder,8,"8,106",All-Rounder,Right-hand,Right-arm Medium-fast,1991-11-05,,2,68,1100,68,18.5,125.8,125,1885,158,62,2485,185,32,true
+7006,Shai Hope,Shai Diego Hope,8,"8,404",Wicket-Keeper,Right-hand,,1993-11-10,,2,58,2200,0,28.5,118.5,118,4585,0,50,2285,0,35,true
+7007,Alzarri Joseph,Alzarri Shaheim Joseph,8,"8,102,402",Bowler,Right-hand,Right-arm Fast,1996-11-20,,12,62,85,92,7.5,25.8,58,125,85,28,385,78,25,true
+7008,Romario Shepherd,Romario Shepherd,8,"8,110",All-Rounder,Right-hand,Right-arm Fast-medium,1994-11-08,,32,42,650,45,18.5,135.8,18,185,22,0,0,0,42,true
+7009,Kyle Mayers,Kyle Mayers,8,"8,110",All-Rounder,Left-hand,Right-arm Medium-fast,1992-09-08,,28,38,920,22,28.5,142.5,28,685,18,22,1085,25,38,true
+7010,Roston Chase,Roston Lamar Chase,8,"8",All-Rounder,Right-hand,Right-arm Off-break,1992-03-22,,18,42,780,35,18.5,118.5,82,1685,52,56,2285,78,48,true
+7011,Akeal Hosein,Akeal Hosein,8,"8,401",All-Rounder,Left-hand,Left-arm Orthodox,1993-08-15,,22,42,220,52,12.5,108.5,28,85,38,8,85,25,38,true
+7012,Brandon King,Brandon King,8,"8",Batsman,Right-hand,,1994-11-25,,3,52,1800,0,32.5,145.8,38,1185,0,0,0,0,32,true
+7013,Obed McCoy,Obed Cisco McCoy,8,"8",Bowler,Left-hand,Left-arm Fast-medium,1997-01-05,,28,28,8,42,7.2,22.5,12,2,18,0,0,0,52,true
+7014,Gudakesh Motie,Gudakesh Motie,8,"8",Bowler,Left-hand,Left-arm Orthodox,1993-04-17,,7,32,45,48,6.5,18.5,28,25,42,8,45,25,45,true
+7015,Sherfane Rutherford,Sherfane Rutherford,8,"8",Batsman,Left-hand,,1998-08-17,,32,38,1200,0,28.5,155.2,8,125,0,0,0,0,55,true
+8001,Wanindu Hasaranga,Wanindu Hasaranga de Silva,7,"7,103",All-Rounder,Right-hand,Leg-break,1997-07-29,,32,68,1200,98,15.5,128.5,48,385,85,12,285,35,10,true
+8002,Dasun Shanaka,Morahennadige Dasun Shanaka,7,"7",All-Rounder,Right-hand,Right-arm Medium,1991-09-09,,33,72,1500,22,18.5,135.8,85,1285,28,12,285,8,42,true
+8003,Pathum Nissanka,Pathum Nissanka,7,"7",Batsman,Right-hand,,1998-08-18,,12,48,1800,0,35.5,138.5,42,1685,0,18,1285,0,20,true
+8004,Kusal Mendis,Kusal Mendis,7,"7",Wicket-Keeper,Right-hand,,1995-02-02,,25,72,2400,0,28.5,135.8,85,2885,0,68,3285,0,26,true
+8005,Charith Asalanka,Charith Asalanka,7,"7",Batsman,Left-hand,Left-arm Orthodox,1997-06-29,,14,52,1600,8,28.5,132.5,52,1185,8,12,485,2,30,true
+8006,Dushmantha Chameera,Dushmantha Chameera,7,"7",Bowler,Right-hand,Right-arm Fast,1992-01-11,,24,42,15,65,7.5,25.8,52,18,85,12,18,32,38,true
+8007,Maheesh Theekshana,Maheesh Theekshana,7,"7,101",Bowler,Right-hand,Right-arm Off-break,2000-08-01,,22,48,45,85,6.5,22.5,28,8,42,0,0,0,32,true
+8008,Matheesha Pathirana,Matheesha Pathirana,7,"7,101",Bowler,Right-hand,Right-arm Fast,2002-12-18,,44,28,8,62,6.8,22.5,8,2,12,0,0,0,28,true
+8009,Dunith Wellalage,Dunith Wellalage,7,"7",All-Rounder,Left-hand,Left-arm Orthodox,2003-07-08,,67,28,380,42,15.5,118.5,22,185,28,8,125,18,45,true
+8010,Kusal Perera,Kusal Janith Perera,7,"7",Wicket-Keeper,Left-hand,,1990-08-17,,2,68,1800,0,25.5,138.5,118,2985,0,52,2285,0,48,true
+8011,Dilshan Madushanka,Dilshan Madushanka,7,"7",Bowler,Left-hand,Left-arm Fast-medium,2000-09-04,,35,22,12,55,6.5,18.5,18,2,28,0,0,0,52,true
+8012,Kasun Rajitha,Kasun Rajitha,7,"7",Bowler,Right-hand,Right-arm Fast-medium,1993-06-15,,55,22,8,38,7.2,22.5,32,18,48,18,85,52,58,true
+8013,Bhanuka Rajapaksa,Bhanuka Rajapaksa,7,"7",Batsman,Left-hand,,1991-05-07,,10,48,1100,0,28.5,145.8,18,285,0,0,0,0,55,true
+8014,Sadeera Samarawickrama,Sadeera Samarawickrama,7,"7",Wicket-Keeper,Right-hand,,1995-04-28,,4,28,650,0,22.5,118.5,28,685,0,2,45,0,62,true
+8015,Dhananjaya de Silva,Dhananjaya de Silva,7,"7",All-Rounder,Right-hand,Right-arm Off-break,1991-09-06,,20,42,1200,32,22.5,125.8,68,1485,38,58,3485,95,35,true
+9001,Shakib Al Hasan,Shakib Al Hasan,9,"9,104",All-Rounder,Left-hand,Left-arm Orthodox,1987-03-24,,75,115,2800,145,22.5,128.5,245,7538,305,68,4485,242,15,true
+9002,Mushfiqur Rahim,Mushfiqur Rahim,9,"9",Wicket-Keeper,Right-hand,,1987-05-09,,15,102,2200,0,22.5,118.5,268,5985,0,92,5285,0,32,true
+9003,Liton Das,Liton Das,9,"9",Wicket-Keeper,Right-hand,,1994-10-13,,5,62,1800,0,25.5,128.5,82,2185,0,42,1685,0,35,true
+9004,Taskin Ahmed,Taskin Ahmed,9,"9,802",Bowler,Right-hand,Right-arm Fast,1995-04-03,,7,42,22,72,7.5,25.8,48,28,62,8,25,28,28,true
+9005,Mustafizur Rahman,Mustafizur Rahman,9,"9,105",Bowler,Left-hand,Left-arm Medium-fast,1995-09-06,,90,68,45,125,6.5,22.5,85,85,145,8,18,18,22,true
+9006,Najmul Hossain Shanto,Najmul Hossain Shanto,9,"9",Batsman,Left-hand,,1998-08-25,,18,48,1600,0,32.5,135.8,52,1685,0,28,1785,0,25,true
+9007,Towhid Hridoy,Towhid Hridoy,9,"9",Batsman,Right-hand,,2001-12-04,,29,28,850,0,35.5,145.8,22,585,0,8,285,0,38,true
+9008,Mehidy Hasan Miraz,Mehidy Hasan Miraz,9,"9",All-Rounder,Right-hand,Right-arm Off-break,1997-10-25,,66,38,520,55,15.5,118.5,52,485,78,42,1285,125,35,true
+9009,Shoriful Islam,Shoriful Islam,9,"9",Bowler,Left-hand,Left-arm Fast-medium,2001-06-03,,55,28,12,48,7.2,22.5,22,8,28,8,25,18,42,true
+9010,Tanzim Hasan Sakib,Tanzim Hasan Sakib,9,"9",Bowler,Right-hand,Right-arm Fast-medium,2002-09-20,,66,15,5,32,7.5,25.8,12,2,18,5,18,12,52,true
+9011,Afif Hossain,Afif Hossain,9,"9",Batsman,Left-hand,Left-arm Orthodox,1999-03-12,,77,38,720,12,22.5,138.5,28,385,8,8,185,2,45,true
+9012,Mahmudullah,Mahmudullah Riyad,9,"9",All-Rounder,Right-hand,Right-arm Off-break,1986-02-04,,5,108,2100,25,22.5,118.5,218,4485,82,58,2885,45,55,true
+9013,Rishad Hossain,Rishad Hossain,9,"9,104",Bowler,Right-hand,Leg-break,2002-01-01,,73,22,25,38,6.8,22.5,8,2,12,0,0,0,48,true
+9014,Tanzid Hasan,Tanzid Hasan,9,"9",Batsman,Left-hand,,2000-05-01,,45,18,580,0,32.5,142.5,8,185,0,2,85,0,58,true
+9015,Nahid Rana,Nahid Rana,9,"9",Bowler,Right-hand,Right-arm Fast,2002-10-08,,28,8,2,18,8.5,28.5,2,0,2,5,25,18,62,true
+10001,Rashid Khan,Rashid Khan,10,"10,109",All-Rounder,Right-hand,Leg-break,1998-09-20,,23,420,2200,185,15.5,155.8,85,685,155,8,285,35,3,true
+10002,Mohammad Nabi,Mohammad Nabi,10,"10",All-Rounder,Right-hand,Right-arm Off-break,1985-01-01,,10,185,3200,95,18.5,138.5,162,2485,125,12,485,28,32,true
+10003,Rahmanullah Gurbaz,Rahmanullah Gurbaz,10,"10,104",Wicket-Keeper,Right-hand,,2001-11-28,,1,58,1800,0,32.5,155.8,38,1285,0,2,85,0,22,true
+10004,Fazalhaq Farooqi,Fazalhaq Farooqi,10,"10,108",Bowler,Left-hand,Left-arm Fast-medium,2000-09-22,,19,42,25,78,6.8,22.5,28,8,45,2,2,8,28,true
+10005,Mujeeb Ur Rahman,Mujeeb Ur Rahman,10,"10",Bowler,Right-hand,Right-arm Off-break,2001-03-28,,15,62,32,92,6.5,22.5,42,18,62,2,8,8,25,true
+10006,Ibrahim Zadran,Ibrahim Zadran,10,"10",Batsman,Right-hand,,1998-12-12,,77,48,1500,0,35.5,128.5,38,1485,0,8,485,0,35,true
+10007,Azmatullah Omarzai,Azmatullah Omarzai,10,"10",All-Rounder,Right-hand,Right-arm Medium,2000-05-01,,39,32,680,32,22.5,135.8,28,485,28,8,285,18,38,true
+10008,Naveen-ul-Haq,Naveen-ul-Haq,10,"10,110",Bowler,Right-hand,Right-arm Fast-medium,1999-09-23,,20,58,45,68,7.2,25.8,28,18,38,0,0,0,32,true
+10009,Gulbadin Naib,Gulbadin Naib,10,"10",All-Rounder,Right-hand,Right-arm Medium-fast,1991-03-23,,22,52,580,25,18.5,125.8,72,785,35,0,0,0,48,true
+10010,Najibullah Zadran,Najibullah Zadran,10,"10",Batsman,Left-hand,,1993-03-09,,12,78,1800,0,22.5,148.5,42,785,0,0,0,0,42,true
+10011,Hashmatullah Shahidi,Hashmatullah Shahidi,10,"10",Batsman,Left-hand,,1994-11-04,,4,48,1200,0,28.5,118.5,68,2085,0,12,785,0,52,true
+10012,Noor Ahmad,Noor Ahmad,10,"10,102",Bowler,Left-hand,Left-arm Chinaman,2005-01-01,,44,38,18,52,6.5,22.5,8,2,12,0,0,0,45,true
+10013,Karim Janat,Karim Janat,10,"10",All-Rounder,Right-hand,Right-arm Medium-fast,1996-04-07,,7,42,650,28,18.5,138.5,22,285,18,0,0,0,55,true
+10014,Sediqullah Atal,Sediqullah Atal,10,"10",Batsman,Left-hand,,1999-04-15,,8,18,420,0,28.5,155.8,2,85,0,0,0,0,62,true
+10015,Fareed Ahmad,Fareed Ahmad,10,"10",Bowler,Right-hand,Right-arm Fast-medium,1994-10-12,,55,28,12,45,7.5,25.8,18,8,28,2,8,8,58,true
